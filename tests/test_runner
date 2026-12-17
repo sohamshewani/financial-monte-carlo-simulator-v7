@@ -1,0 +1,16 @@
+import org.junit.runner.RunWith;
+import org.junit.runners.Suite;
+import org.junit.runners.Suite.SuiteClasses;
+
+@RunWith(Suite.class)
+@SuiteClasses({
+    ConfigLoaderTest.class,
+    PortfolioTest.class,
+    MonteCarloSimulatorTest.class,
+    TaxLossHarvestingTest.class,
+    ReportGeneratorTest.class,
+    ValidationUtilsTest.class,
+    FileUtilsTest.class
+})
+public class TestRunner {
+}
